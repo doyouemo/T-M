@@ -70,3 +70,10 @@ Release/
 *.log
 logs/
 *.csv.bak
+
+# KiCad
+**/.history/
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
