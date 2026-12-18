@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "T-M")(type "KiCad")(uri "${KIPRJMOD}/../../lib/T-M.pretty")(options "")(descr "shared T-M library"))
+)
